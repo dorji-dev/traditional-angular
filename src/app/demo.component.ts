@@ -10,6 +10,7 @@ export class DemoComponent {
   count = 0;
   firstName = 'John';
   lastName = 'Doe';
+  timer = 0;
 
   @Input({ required: true })
   inputValue = '';
@@ -27,5 +28,11 @@ export class DemoComponent {
 
   get fullName() {
     return `${this.firstName} ${this.lastName}`;
+  }
+
+  startCounter() {
+    setTimeout(() => {
+      this.timer++;
+    }, 1000);
   }
 }
